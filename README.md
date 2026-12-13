@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/logo-unal.jpg" alt="Escudo UNAL" width="180">
+  <img src="docs/logo-unal.png" alt="Escudo UNAL" width="180">
 </p>
 
 # Programación Orientada a Objetos (2026-2S)
